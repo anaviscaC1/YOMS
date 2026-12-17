@@ -94,6 +94,20 @@ section.cat{padding:64px 0 8px}
 .ex .price{font:800 1.4rem "Baloo 2";color:var(--pink);margin-bottom:8px}
 .ex .add{margin-top:auto}
 
+/* Más productos */
+.more{padding:70px 0 10px}
+.more h2{font-size:clamp(1.9rem,3.4vw,2.7rem);color:var(--plum);text-align:center}
+.more .lead{text-align:center;margin:6px 0 30px;color:#5a4455}
+.mp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}
+.mp{border-radius:22px;overflow:hidden;background:#101a33;color:#fff;border:2px solid var(--gold);display:flex;flex-direction:column}
+.mp img{aspect-ratio:1;object-fit:cover;width:100%}
+.mp div{padding:16px;display:flex;flex-direction:column;gap:2px;flex:1}
+.mp h3{font-size:1.35rem;color:#f1d58b}
+.mp .parts{font-size:.88rem;color:#cdd3e6}
+.mp .price{font:800 1.5rem "Baloo 2";color:#fff;margin:6px 0 10px}
+.mp .add{margin-top:auto;background:var(--gold)}
+.mp .add:hover{background:var(--pink)}
+
 /* Cómo pedir */
 .how{margin-top:70px;background:var(--plum);color:#fff;padding:60px 0;position:relative}
 .how .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
@@ -163,6 +177,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--pink);outline:none}
         <li><a href="#inicio">Inicio</a></li>
         <li><a href="#catalogo">Catálogo</a></li>
         <li><a href="#extras">Extras</a></li>
+        <li><a href="#mas-productos">Más productos</a></li>
         <li><a href="#como-pedir">Cómo pedir</a></li>
       </ul>
     </nav>
@@ -181,7 +196,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--pink);outline:none}
     <div>
       <h1>Regala rosas, lirios, girasoles y gerberas en ese día tan especial</h1>
       <p class="tag">¡En YOM’S tenemos el ramo perfecto!</p>
-      <p class="wa-line">WhatsApp 4276-1812</p>
+      <p class="wa-line">WhatsApp 4276-1812 · 33771 4364</p>
       <div class="cta">
         <a class="pill" href="#catalogo">Armar mi cotización</a>
         <a class="pill wa" href="https://wa.me/50242761812?text=Hola%20YOM%E2%80%99S%2C%20quiero%20informaci%C3%B3n%20sobre%20sus%20ramos." target="_blank" rel="noopener">Escribir por WhatsApp</a>
@@ -209,6 +224,12 @@ input:focus,select:focus,textarea:focus{border-color:var(--pink);outline:none}
   <div class="ex-grid" id="exGrid"></div>
 </section>
 
+<section class="more wrap" id="mas-productos">
+  <h2>Más productos YOM’S</h2>
+  <p class="lead">Detalles personalizados para toda ocasión. Los precios “desde” se confirman según el diseño que pidas.</p>
+  <div class="mp-grid" id="mpGrid"></div>
+</section>
+
 <section class="how" id="como-pedir">
   <div class="wrap">
     <div>
@@ -218,7 +239,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--pink);outline:none}
         <li>Abre tu cotización, completa tus datos y revisa el total.</li>
         <li>Envíala por WhatsApp y confirmamos disponibilidad y entrega.</li>
       </ol>
-      <p class="pay"><b>Medios de pago:</b> transferencias bancarias y efectivo.</p>
+      <p class="pay"><b>Contacto:</b> 4276-1812 · 33771 4364<br><b>Medios de pago:</b> transferencias bancarias y efectivo.</p>
       <button class="pill" id="openCart2">Ver mi cotización</button>
     </div>
     <div class="flower"><img src="img/lirios-puros.jpg" alt="Ramo de lirios rosados" loading="lazy"></div>
@@ -228,7 +249,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--pink);outline:none}
 
 <footer>
   <img src="img/logo.png" alt="YOM’S" loading="lazy">
-  <p>YOM’S · Ramos naturales<br>WhatsApp <a href="https://wa.me/50242761812" target="_blank" rel="noopener">4276-1812</a></p>
+  <p>YOM’S · Ramos naturales<br>WhatsApp <a href="https://wa.me/50242761812" target="_blank" rel="noopener">4276-1812</a> · 33771 4364</p>
 </footer>
 
 <a class="fab" href="https://wa.me/50242761812?text=Hola%20YOM%E2%80%99S%2C%20quiero%20informaci%C3%B3n%20sobre%20sus%20ramos." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
@@ -253,7 +274,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--pink);outline:none}
   </div>
   <div class="df">
     <div class="tot"><span>Total estimado</span><span id="tot">Q0.00</span></div>
-    <p class="fine">No incluye envío. Confirmamos disponibilidad y precio final por WhatsApp.</p>
+    <p class="fine">No incluye envío. Los productos con precio “desde” se confirman según el diseño. Confirmamos disponibilidad y precio final por WhatsApp.</p>
     <button class="pill wa" id="send" disabled>Enviar cotización por WhatsApp</button>
   </div>
 </aside>
@@ -283,6 +304,15 @@ const EXTRAS = [
   {id:"tarjeta", n:"Tarjeta personalizada", p:10, img:"tarjeta"},
   {id:"liston", n:"Listón con frase personalizada", p:10, img:"listones"}
 ];
+const MORE = [
+  {n:"Vasos personalizados", p:100, img:"vasos", d:"Con tu nombre y diseño. Envíos a domicilio."},
+  {n:"Caja dulcera", p:15, desde:1, img:"caja-dulcera", d:"Personalizada con el tema de tu fiesta."},
+  {n:"Cajas de baby shower", p:30, desde:1, img:"baby-shower", d:"Cajas con letras para decorar."},
+  {n:"Bolsas de snacks", p:5, desde:1, img:"snacks", d:"Bolsas personalizadas para recuerdos."},
+  {n:"Cuadros personalizados", p:60, desde:1, img:"cuadros", d:"Cuadros a tu gusto para regalar."},
+  {n:"Fresas con chocolate", p:60, desde:1, img:"fresas", d:"Cajas de fresas decoradas."},
+  {n:"Globos burbuja", p:50, desde:1, img:"globos", d:"Con mensaje personalizado."}
+];
 const $ = s => document.querySelector(s);
 const Q = n => "Q" + n.toLocaleString("es-GT",{minimumFractionDigits:2,maximumFractionDigits:2});
 let cart = [];
@@ -290,6 +320,7 @@ try { cart = JSON.parse(localStorage.getItem("yoms-cart")||"[]"); } catch(e){}
 
 // Catálogo
 $("#catNav").innerHTML = CATS.map(c=>`<li><a href="#${c.id}"><img src="img/${c.img}.jpg" alt="" loading="lazy">${c.short}</a></li>`).join("");
+$("#catNav").insertAdjacentHTML("beforeend",`<li><a href="#extras"><img src="img/corona-grande.jpg" alt="" loading="lazy">Extras</a></li><li><a href="#mas-productos"><img src="img/vasos.jpg" alt="" loading="lazy">Más productos</a></li>`);
 $("#catalogo").innerHTML = CATS.map((c,ci)=>`
 <section class="cat" id="${c.id}">
   <div class="cat-grid">
@@ -312,7 +343,14 @@ $("#exGrid").innerHTML = EXTRAS.map((e,i)=>`
     <div><h3>${e.n}</h3><span class="price">${Q(e.p)}${e.unit?" "+e.unit:""}</span>
     <button class="add" data-k="e${i}">Añadir a mi cotización</button></div></article>`).join("");
 
+$("#mpGrid").innerHTML = MORE.map((e,i)=>`
+  <article class="mp"><img src="img/${e.img}.jpg" alt="${e.n}" loading="lazy">
+    <div><h3>${e.n}</h3><span class="parts">${e.d}</span>
+    <span class="price">${e.desde?"Desde ":""}${Q(e.p)}</span>
+    <button class="add" data-k="m${i}">Añadir a mi cotización</button></div></article>`).join("");
+
 function lookup(k){
+  if(k[0]==="m"){const e=MORE[+k.slice(1)];return {id:k,name:e.n,sub:e.desde?"Precio desde "+Q(e.p):"Producto",p:e.p,msg:e.n+(e.desde?" (desde "+Q(e.p)+")":"")};}
   if(k[0]==="e"){const e=EXTRAS[+k.slice(1)];return {id:k,name:e.n,sub:e.unit?"Extra · "+Q(e.p)+" c/u":"Extra",p:e.p,msg:e.n};}
   const [ci,i]=k.slice(1).split("-").map(Number),c=CATS[ci],it=c.items[i];
   const label=(c.title+" "+c.sub).replace("Ramos mixtos","Ramo mixto").replace(/^Ramos /,"Ramo ");
