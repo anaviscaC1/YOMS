@@ -186,8 +186,18 @@ input:focus,select:focus,textarea:focus{border-color:var(--pink);outline:none}
   .cartbtn{margin-left:auto}
   .hero .wrap{grid-template-columns:1fr;padding:36px 0 110px}
   .hero-art{max-width:380px}
-  .cat-grid,.how .wrap{grid-template-columns:1fr}
-  .cat-art{position:static;max-width:300px;margin:0 auto}
+  .how .wrap{grid-template-columns:1fr}
+  .cat-grid{grid-template-columns:minmax(110px,34%) 1fr;gap:14px}
+  .cat-art{top:80px}
+  section.cat{padding-top:44px}
+  .cat h2{font-size:1.7rem}
+  .cat .lead{font-size:.9rem;margin:6px 0 14px}
+  .sizes{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+  .size{padding:12px;border-radius:14px}
+  .size h3{font-size:1.1rem}
+  .size .parts{font-size:.82rem}
+  .size .price{font-size:1.3rem;margin:2px 0 8px}
+  .size .add{padding:9px 8px;font-size:.82rem}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
