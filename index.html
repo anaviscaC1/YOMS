@@ -37,6 +37,8 @@ nav a:hover{color:var(--pink)}
 .pill{border:0;border-radius:999px;padding:10px 18px;font:800 .95rem Nunito;color:#fff;background:var(--grad);text-decoration:none;cursor:pointer;white-space:nowrap;display:inline-flex;align-items:center;gap:8px}
 .pill.wa{background:var(--wa)}
 .pill.ghost{background:#fff;color:var(--plum);box-shadow:inset 0 0 0 2px var(--plum)}
+.fbhdr{color:#1877f2;display:grid;place-items:center;padding:6px}
+.how .pill.ghost{background:#fff}
 .cartbtn{background:none;border:0;font:800 1rem Nunito;color:var(--ink);cursor:pointer;display:flex;align-items:center;gap:8px;position:relative;padding:6px}
 .cartbtn .n{position:absolute;top:-4px;left:18px;background:var(--pink);color:#fff;border-radius:999px;font-size:.7rem;min-width:19px;height:19px;display:grid;place-items:center}
 
@@ -182,6 +184,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--pink);outline:none}
       </ul>
     </nav>
     <a class="pill call" href="https://wa.me/50242761812" target="_blank" rel="noopener">WhatsApp: 4276-1812</a>
+    <a class="fbhdr" href="https://www.facebook.com/share/19h81aKpNC/" target="_blank" rel="noopener" aria-label="Facebook de YOM’S"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.5-3.3h-3.3V8.4c0-.9.4-1.7 1.8-1.7h1.6V3.8c-.3 0-1.300-.2-2.500-.2-2.600 0-4.300 1.600-4.300 4.400v2.500H7.200v3.300H10V22z"/></svg></a>
     <button class="cartbtn" id="openCart" aria-label="Abrir mi cotización">
       <span id="hdrTotal">Q0.00</span>
       <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg>
@@ -240,7 +243,8 @@ input:focus,select:focus,textarea:focus{border-color:var(--pink);outline:none}
         <li>Envíala por WhatsApp y confirmamos disponibilidad y entrega.</li>
       </ol>
       <p class="pay"><b>Contacto:</b> 4276-1812 · 33771 4364<br><b>Medios de pago:</b> transferencias bancarias y efectivo.</p>
-      <button class="pill" id="openCart2">Ver mi cotización</button>
+      <div class="cta"><button class="pill" id="openCart2">Ver mi cotización</button>
+        <a class="pill ghost fb" href="https://www.facebook.com/share/19h81aKpNC/" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.5-3.3h-3.3V8.4c0-.9.4-1.7 1.8-1.7h1.6V3.8c-.3 0-1.300-.2-2.500-.2-2.600 0-4.300 1.600-4.300 4.400v2.500H7.200v3.300H10V22z"/></svg> Síguenos en Facebook</a></div>
     </div>
     <div class="flower"><img src="img/lirios-puros.jpg" alt="Ramo de lirios rosados" loading="lazy"></div>
   </div>
@@ -250,6 +254,7 @@ input:focus,select:focus,textarea:focus{border-color:var(--pink);outline:none}
 <footer>
   <img src="img/logo.png" alt="YOM’S" loading="lazy">
   <p>YOM’S · Ramos naturales<br>WhatsApp <a href="https://wa.me/50242761812" target="_blank" rel="noopener">4276-1812</a> · 33771 4364</p>
+  <p><a href="https://www.facebook.com/share/19h81aKpNC/" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.5-3.3h-3.3V8.4c0-.9.4-1.7 1.8-1.7h1.6V3.8c-.3 0-1.300-.2-2.500-.2-2.600 0-4.300 1.600-4.300 4.400v2.500H7.200v3.300H10V22z"/></svg> Facebook de YOM’S</a></p>
 </footer>
 
 <a class="fab" href="https://wa.me/50242761812?text=Hola%20YOM%E2%80%99S%2C%20quiero%20informaci%C3%B3n%20sobre%20sus%20ramos." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
